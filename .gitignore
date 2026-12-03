@@ -1,0 +1,13 @@
+node_modules/
+out/
+build/
+coverage/
+*.log
+*.tar.gz
+*.bundle
+.env
+.env.*
+wallet*.json
+keypair*.json
+tests/*-report.json
+.DS_Store
